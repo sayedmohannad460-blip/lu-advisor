@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "id": "registration-l2-l3-en",
+      "name": "Fiche_Inscription_Informatique_L2_L3_Eng_261124_064205.pdf"
+    },
+    {
+      "id": "registration-l2-l3-fr",
+      "name": "Fiche_Inscription_Informatique_L2_L3_Fr_261124_064152.pdf"
+    },
+    {
+      "id": "registration-l3-en",
+      "name": "Fiche_Inscription_Informatique_L3_Eng_261124_064136.pdf"
+    },
+    {
+      "id": "registration-l3-fr",
+      "name": "Fiche_Inscription_Informatique_L3_FR_261124_064124.pdf"
+    },
+    {
+      "id": "professor-registration-explanation",
+      "name": "User-provided transcripts WA0051_WA0054"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "semesters": [
+    {
+      "semester": 1,
+      "expected_credits": 30,
+      "listed_credits": 30
+    },
+    {
+      "semester": 2,
+      "expected_credits": 30,
+      "listed_credits": 30
+    }
+  ],
+  "courses": [
+    {
+      "code": "M1100",
+      "name": {
+        "fr": "Algèbre 1",
+        "en": "Algebra 1"
+      },
+      "level": "L1",
+      "semester": 1,
+      "credits": 6
+    },
+    {
+      "code": "M1101",
+      "name": {
+        "fr": "Analyse 1",
+        "en": "Analysis 1 (Calculus 1)"
+      },
+      "level": "L1",
+      "semester": 1,
+      "credits": 6
+    },
+    {
+      "code": "P1100",
+      "name": {
+        "fr": "Mécanique",
+        "en": "Mechanics"
+      },
+      "level": "L1",
+      "semester": 1,
+      "credits": 6
+    },
+    {
+      "code": "P1101",
+      "name": {
+        "fr": "Électricité et Magnétisme",
+        "en": "Electricity and Magnetism"
+      },
+      "level": "L1",
+      "semester": 1,
+      "credits": 6
+    },
+    {
+      "code": "I1100",
+      "name": {
+        "fr": "Introduction à l'Informatique",
+        "en": "Introduction to Computer Science"
+      },
+      "level": "L1",
+      "semester": 1,
+      "credits": 3
+    },
+    {
+      "code": "S1101",
+      "name": {
+        "fr": "Statistique",
+        "en": "Statistics"
+      },
+      "level": "L1",
+      "semester": 1,
+      "credits": 3
+    },
+    {
+      "code": "M1102",
+      "name": {
+        "fr": "Algèbre 2",
+        "en": "Algebra 2"
+      },
+      "level": "L1",
+      "semester": 2,
+      "credits": 3
+    },
+    {
+      "code": "M1103",
+      "name": {
+        "fr": "Analyse 2",
+        "en": "Analysis 2 (Calculus 2)"
+      },
+      "level": "L1",
+      "semester": 2,
+      "credits": 6
+    },
+    {
+      "code": "M1104",
+      "name": {
+        "fr": "Algèbre 3",
+        "en": "Algebra 3"
+      },
+      "level": "L1",
+      "semester": 2,
+      "credits": 6
+    },
+    {
+      "code": "M1105",
+      "name": {
+        "fr": "Analyse 3",
+        "en": "Analysis 3 (Calculus 3)"
+      },
+      "level": "L1",
+      "semester": 2,
+      "credits": 6
+    },
+    {
+      "code": "M1106",
+      "name": {
+        "fr": "Introduction à l'Analyse Numérique",
+        "en": "Introduction to Numerical Analysis"
+      },
+      "level": "L1",
+      "semester": 2,
+      "credits": 3
+    },
+    {
+      "code": "I1101",
+      "name": {
+        "fr": "Programmation Impérative (Langage C)",
+        "en": "Imperative Programming (C Language)"
+      },
+      "level": "L1",
+      "semester": 2,
+      "credits": 6
+    }
+  ]
+}

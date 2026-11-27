@@ -1,0 +1,117 @@
+{
+  "elective_groups": [
+    {
+      "semester": 3,
+      "choose": 1,
+      "offered_codes": [
+        "I2231",
+        "I2235"
+      ]
+    },
+    {
+      "semester": 4,
+      "choose": 1,
+      "offered_codes": [
+        "I2233",
+        "I2236"
+      ]
+    },
+    {
+      "semester": 5,
+      "choose": 1,
+      "offered_codes": [
+        "I3350",
+        "I3351"
+      ]
+    },
+    {
+      "semester": 6,
+      "choose": 3,
+      "offered_codes": [
+        "I3330",
+        "I3332",
+        "I3333",
+        "I3335",
+        "I3336"
+      ]
+    },
+    {
+      "semester": 6,
+      "choose": 1,
+      "offered_codes": [
+        "I3340"
+      ]
+    },
+    {
+      "semester": 6,
+      "choose": 1,
+      "offered_codes": [
+        "I3346"
+      ],
+      "credit_options": [
+        {
+          "course_count": 1,
+          "credits_per_course": 6
+        },
+        {
+          "course_count": 2,
+          "credits_per_course": 3
+        }
+      ]
+    }
+  ],
+  "l3_registration": {
+    "form_if_no_outstanding_l2_courses": "L3",
+    "form_if_any_outstanding_l2_course": "L2_L3",
+    "register_all_outstanding_l2_first": true,
+    "annual_outstanding_l2_credit_limit_for_full_l3_plan": 12,
+    "above_limit": "Determine eligible L3 courses by reviewing the transcript.",
+    "cross_language_electives": "Students may select the other teaching language. Instruction and exams follow the course language."
+  },
+  "source_refs": {
+    "elective_groups": [
+      "registration-l2-l3-en",
+      "registration-l2-l3-fr",
+      "registration-l3-en",
+      "registration-l3-fr"
+    ],
+    "l3_registration": {
+      "form_if_no_outstanding_l2_courses": "WA0051",
+      "form_if_any_outstanding_l2_course": "WA0051",
+      "register_all_outstanding_l2_first": "WA0052",
+      "annual_outstanding_l2_credit_limit_for_full_l3_plan": "WA0052",
+      "above_limit": "WA0052",
+      "cross_language_electives": "WA0053",
+      "source_id": "professor-registration-explanation"
+    }
+  },
+  "s6_registration": {
+    "required_course_codes": [
+      "L3300",
+      "I3307",
+      "I3308"
+    ],
+    "required_as_only_offered_choice": [
+      "I3340",
+      "I3346"
+    ],
+    "elective_selection_column": "Choisi",
+    "no_checkbox": "not_offered",
+    "heavy_checkbox_teaching_language_by_form": {
+      "fr": "en",
+      "en": "fr"
+    },
+    "source_id": "professor-registration-explanation",
+    "recording": "WA0054"
+  },
+  "registration_form_languages": {
+    "fr": {
+      "L3": "registration-l3-fr",
+      "L2_L3": "registration-l2-l3-fr"
+    },
+    "en": {
+      "L3": "registration-l3-en",
+      "L2_L3": "registration-l2-l3-en"
+    }
+  }
+}

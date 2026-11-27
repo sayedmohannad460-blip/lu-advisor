@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/* LU CS Academic Advisor — Campus Navy / Warm Ivory / Amber Gold */
+@theme {
+  --color-navy-950: #0a1a31;
+  --color-navy-900: #0f2544;
+  --color-navy-800: #173259;
+  --color-navy-700: #20406f;
+
+  --color-royal-700: #1d43a0;
+  --color-royal-600: #2453b3;
+  --color-royal-500: #3468d6;
+  --color-royal-100: #dbe5fa;
+  --color-royal-50: #eff4fd;
+
+  --color-gold-600: #9a6d14;
+  --color-gold-500: #c9952b;
+  --color-gold-400: #e0b24f;
+  --color-gold-100: #f7eacb;
+  --color-gold-50: #fcf6e8;
+
+  --color-ivory: #faf8f4;
+  --color-ivory-200: #f0ece3;
+  --color-line: #e7e1d5;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(180deg, #f4f7fb 0%, #faf8f4 50%, #f3f5f8 100%);
+  color: var(--color-navy-900);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Arabic text: comfortable font and line height */
+.font-arabic,
+[dir="rtl"] {
+  font-family: var(--font-arabic), "Segoe UI", Tahoma, "Noto Sans Arabic", Arial, sans-serif;
+  line-height: 1.75;
+}
+
+/* Chat scrollbar */
+.chat-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #cfc7b6 transparent;
+}
+
+/* Typing indicator */
+.typing-dots {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+.typing-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: var(--color-royal-500);
+  opacity: 0.35;
+  animation: typing 1.2s infinite ease-in-out;
+}
+.typing-dots span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing-dots span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes typing {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .typing-dots span {
+    animation: none;
+  }
+}
+
+/* ---------- Print: clean Registration Checklist only ---------- */
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .no-print,
+  header nav,
+  button,
+  input,
+  textarea,
+  form {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  * {
+    box-shadow: none !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

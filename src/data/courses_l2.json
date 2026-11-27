@@ -1,0 +1,258 @@
+{
+    "academic_year": "2026-2027",
+    "section": "III",
+    "courses": [
+        {
+            "code": "M2250",
+            "name": {
+                "en": "Mathematics for Computer Science",
+                "fr": "Math pour l'Informatique"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 3,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "S2250",
+            "name": {
+                "en": "Introduction to Probability",
+                "fr": "Calcul de Probabilites"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2201",
+            "name": {
+                "en": "Web Development Client-side",
+                "fr": "Developpement Web Cote Client"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2202",
+            "name": {
+                "en": "Computer Organization",
+                "fr": "Organisation des Ordinateurs"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2203",
+            "name": {
+                "en": "Operating Systems I",
+                "fr": "Systemes Informatiques 1"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2204",
+            "name": {
+                "en": "Imperative Programming",
+                "fr": "Programmation Imperative"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 5,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2205",
+            "name": {
+                "en": "Graph Theory",
+                "fr": "Theorie des Graphes"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 3,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "M2251",
+            "name": {
+                "en": "Numerical Analysis",
+                "fr": "Analyse Numerique"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 3,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I2231",
+            "name": {
+                "en": "Operational Research",
+                "fr": "Recherche Operationnelle"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I2232",
+            "name": {
+                "en": "Functional Programming",
+                "fr": "Programmation Fonctionnelle"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 3,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I2235",
+            "name": {
+                "en": "General-Purpose Programming Concepts",
+                "fr": "Concepts de programmation à usage général"
+            },
+            "level": "L2",
+            "semester": 3,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I2206",
+            "name": {
+                "en": "Data Structures",
+                "fr": "Structures de Donnees"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 5,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2207",
+            "name": {
+                "en": "Computer Architecture",
+                "fr": "Architectures des Ordinateurs"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2208",
+            "name": {
+                "en": "Computer Networks",
+                "fr": "Reseaux Informatiques"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2209",
+            "name": {
+                "en": "Logical Programming",
+                "fr": "Programmation Logique"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2210",
+            "name": {
+                "en": "Database I",
+                "fr": "Base de Donnees 1"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 5,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2211",
+            "name": {
+                "en": "Object Oriented Programming",
+                "fr": "Programmation Orientee Objet"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 5,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I2233",
+            "name": {
+                "en": "Computer Graphics",
+                "fr": "Infographie"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I2234",
+            "name": {
+                "en": "Introduction to Image Processing",
+                "fr": "Introduction au Traitement d'images"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 3,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I2236",
+            "name": {
+                "en": "Introduction to Embedded Systems",
+                "fr": "Introduction aux systèmes embarqués"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I2237",
+            "name": {
+                "en": "Applied Graph Theory",
+                "fr": "Théorie des graphes appliquée"
+            },
+            "level": "L2",
+            "semester": 4,
+            "credits": 3,
+            "required": false,
+            "offered": false
+        }
+    ]
+}

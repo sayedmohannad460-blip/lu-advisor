@@ -1,0 +1,296 @@
+{
+    "academic_year": "2026-2027",
+    "section": "III",
+    "courses": [
+        {
+            "code": "DRH300",
+            "name": {
+                "en": "Human Rights",
+                "fr": "Droit de l'Homme"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 3,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3301",
+            "name": {
+                "en": "Software Engineering",
+                "fr": "Genie Logiciel"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3302",
+            "name": {
+                "en": "Web Development Server-side",
+                "fr": "Developpement Web Cote Serveur"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3303",
+            "name": {
+                "en": "Operating System II",
+                "fr": "Systemes Informatiques II"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3304",
+            "name": {
+                "en": "Network Administration and Security",
+                "fr": "Administration et Securite des Reseaux"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3305",
+            "name": {
+                "en": "Graphical Interface and Application",
+                "fr": "Interface Graphique et Application"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 3,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3306",
+            "name": {
+                "en": "Database II",
+                "fr": "Base de donnees 2"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 3,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3350",
+            "name": {
+                "en": "Mobile Application Development",
+                "fr": "Developpement d'Application Mobile"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 5,
+            "required": false,
+            "offered": true,
+            "teaching_language": "en"
+        },
+        {
+            "code": "I3351",
+            "name": {
+                "en": "Systems Administration",
+                "fr": "Administration Systemes"
+            },
+            "level": "L3",
+            "semester": 5,
+            "credits": 5,
+            "required": false,
+            "offered": true,
+            "teaching_language": "fr"
+        },
+        {
+            "code": "L3300",
+            "name": {
+                "en": "Foreign Language",
+                "fr": "Langue Etrangere"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3307",
+            "name": {
+                "en": "Language Theory",
+                "fr": "Theorie des Langages"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3308",
+            "name": {
+                "en": "Project",
+                "fr": "Projet"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 4,
+            "required": true,
+            "offered": true
+        },
+        {
+            "code": "I3330",
+            "name": {
+                "en": "IT Project Management",
+                "fr": "Gestion de Projets Informatiques"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I3331",
+            "name": {
+                "en": "Computer Science and Society",
+                "fr": "Informatique et Societe"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I3332",
+            "name": {
+                "en": "New Generation Programming Language",
+                "fr": "Langage de Programmation Nouvelle Generation"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I3333",
+            "name": {
+                "en": "Image Synthesis",
+                "fr": "Synthese d'images"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I3335",
+            "name": {
+                "en": "Introduction to Artificial Intelligence",
+                "fr": "Introduction à l'intelligence artificielle"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I3336",
+            "name": {
+                "en": "Introduction to Cybersecurity",
+                "fr": "Introduction à la cybersécurité"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I3340",
+            "name": {
+                "en": "Parallel Programming",
+                "fr": "Programmation Parallele"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 4,
+            "required": false,
+            "offered": true
+        },
+        {
+            "code": "I3341",
+            "name": {
+                "en": "Advanced Algorithms",
+                "fr": "Algorithmique Avancee"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 4,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I3342",
+            "name": {
+                "en": "Advanced Logic Circuits",
+                "fr": "Circuits Logiques Avancees"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I3343",
+            "name": {
+                "en": "Environment and Pollution",
+                "fr": "L'environnement et la Pollution"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 3,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I3344",
+            "name": {
+                "en": "Numerical Simulation and Modeling",
+                "fr": "Simulation Numerique et Modelisation"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 6,
+            "required": false,
+            "offered": false
+        },
+        {
+            "code": "I3346",
+            "name": {
+                "en": "Network Workshop 1",
+                "fr": "Atelier Reseau 1"
+            },
+            "level": "L3",
+            "semester": 6,
+            "credits": 6,
+            "required": false,
+            "offered": true
+        }
+    ]
+}
